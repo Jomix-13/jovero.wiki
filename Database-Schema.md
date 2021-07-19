@@ -2,9 +2,9 @@
 | Column Name   | Data Type     | Details       |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| username  | varchar | not null, indexed, unique |
+| userName  | varchar | not null, indexed, unique |
 | email  | varchar  | not null, indexed, unique  |
-| hashed_password  | binary string | not null |
+| hashedPassword  | binary string | not null |
 | created_at  | datetime | not null  |
 | updated_at  | datetime | not null  |
 
@@ -22,7 +22,7 @@
 |address|	varchar	|not null|
 |city|	varchar	|not null|
 |state|	varchar	|not null|
-|zipcode|	varchar	|not null|
+|zipCode|	varchar	|not null|
 |created_at|	datetime|	not null|
 |updated-at|	datetime|	not null|
 
