@@ -6,4 +6,4 @@ a [Yelp] clone, is a social media application that allows users can provide rati
 
 ## [Database-Schema](https://github.com/Jomix-13/W16-Proj/wiki/Database-Schema)
 
-## [MVP List]
+## [MVP List](https://github.com/Jomix-13/W16-Proj/wiki/MVP-List)
