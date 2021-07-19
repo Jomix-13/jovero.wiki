@@ -1,7 +1,3 @@
-Business Page
-Search / filters
-Reviews / ratings
-
 a [Yelp] clone, is a social media application that allows users can provide rating and reviews to businesses.
 
 1. New account creation, login, log out, and guest/demo log in
