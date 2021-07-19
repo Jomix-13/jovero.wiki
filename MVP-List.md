@@ -2,24 +2,22 @@ Business Page
 Search / filters
 Reviews / ratings
 
-a YELP clone is a website for users to ask questions, answer questions, and upvote or downvote answers and questions.
+a [Yelp] clone, is a social media application that allows users can provide rating and reviews to businesses.
 
 1. New account creation, login, log out, and guest/demo log in
 
    * Users can sign up, log in, and log out.
    * Users can use a demo login to try the site.
-   * Users can't use certain features without logging in (like ask parenting questions and voting on posts).
-   * Logged-in users are directed to their profile page which displays their posts.
-   * Logged out users are directed to a page displaying several recent posts. 
+   * Users can't use certain features without logging in (like submit review or rating)
+   * Logged-in users are directed to home page has all businesses.
 
 2. Hosting on Heroku
 
-3. Ask questions
-    * A logged-in user can post a question.
-    * Logged in users can edit and delete their own questions.
-    * All users can view a sampling of the most recent posts.
+3. Reviews / ratings
+    * A logged-in user can post a review.
+    * Logged in users can edit and delete their own reviews.
+    * A logged-in user can post a rate the business.
+    * All users can view a rating and reviews for all businesses.
 
-4. Answer questions
-    * Logged in users can post comments on questions.
-    * Logged in users can edit and delete their own comments.
-    * All users can view comments on questions.
+4. Search / filters
+    * All users can search for businesses by name, address and/or zipCode.
