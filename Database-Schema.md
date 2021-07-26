@@ -19,6 +19,7 @@
 |ownerId|	integer	|not null, foreign key|
 |title|	varchar	|not null|
 |description|	text	|not null|
+|image|	varchar	|not null|
 |address|	varchar	|not null|
 |city|	varchar	|not null|
 |state|	varchar	|not null|
