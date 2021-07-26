@@ -15,5 +15,8 @@ a [Yelp] clone, is a social media application that allows users can provide rati
     * A logged-in user can post a rate the business.
     * All users can view a rating and reviews for all businesses.
 
-4. Search / filters
-    * All users can search for businesses by name, address and/or zipCode.
+
+4. New Business
+    * A logged-in user can create a business.
+    * Logged in users can edit and delete their own business.
+    * All users can view all businesses.
